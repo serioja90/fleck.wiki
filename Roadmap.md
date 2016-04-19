@@ -17,6 +17,6 @@ The roadmap defines the features we would like to have in __Fleck__.
 
 ## Consumer
   - [x] Support for action deprecation. A possible solution could be a new method of `Fleck::Consumer::Response`, which enables action deprecation notification.
-  - [ ] A `before` class method for `Fleck::Consumer`, which take a block as argument to be executed before consumer start. This could be useful if we want to initialize some instance variables before consumer start.
+  - [x] A `before` class method for `Fleck::Consumer`, which take a block as argument to be executed before consumer start. This could be useful if we want to initialize some instance variables before consumer start.
   - [x] Consumer `actions` support. This will be a map of actions to consumer methods, that will be used to automatically execute a method associated to a request action.
   - [ ] Configuration option to disable consumer autostart.
