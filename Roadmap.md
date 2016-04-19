@@ -11,7 +11,7 @@ The roadmap defines the features we would like to have in __Fleck__.
 ## Client
   - [x] `:version` option for requests for action version specification.
   - [x] Support for deprecations in responses, so that a consumer service could reply with a response and tell us if the action is deprecated.
-  - [ ] Concurrency for responses fetching.
+  - [x] Concurrency for responses fetching.
   - [ ] Distinguish expired requests from normally executed requests, in order to be able to have a different behaviour for expired requests.
   - [x] Support `app_name` configuration, to be used as default `app_id` in requests.
 
