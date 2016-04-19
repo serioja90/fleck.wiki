@@ -6,6 +6,8 @@ The roadmap defines the features we would like to have in __Fleck__.
 ## Fleck
 
   - [ ] A test mode for `Fleck`, to be used for consumers test.
+  - [ ] Define new tests for automated testing.
+  - [ ] Default configuration for SSL/TLS connections.
 
 
 ## Client
