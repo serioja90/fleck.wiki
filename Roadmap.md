@@ -13,3 +13,4 @@ The roadmap defines the features we would like to have in __Fleck__.
 ## Consumer
   - [ ] Allow to start consumer in blocking and non-blocking mode, when autostart is disabled.
   - [x] Customized prefetch with the possibility to leave the default RabbitMQ value.
+  - [ ] Prevent from using reserved method names as actions.
