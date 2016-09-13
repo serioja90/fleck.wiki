@@ -12,3 +12,4 @@ The roadmap defines the features we would like to have in __Fleck__.
   - [x] Multiple hosts support for both client and consumer.
   - [ ] Environment for client and consumer.
   - [ ] Requests/Responses data compression (see [Zlib](http://ruby-doc.org/stdlib-2.1.4/libdoc/zlib/rdoc/Zlib.html)).
+  - [ ] Links between Fleck::Consumers for easy comunication between services.
